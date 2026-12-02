@@ -2,6 +2,13 @@
 
 This repository is the technical source of truth for `z-code-allocation`, the authoritative workflow for looking up, reserving, confirming, failing, or checking record codes through the configured central allocator.
 
+## Maintained Notion SOP
+
+- [Z-Code-Allocation-Skill-SOP](https://app.notion.com/p/3a3a3e33d58180f7bf5ed69f0a398b84)
+
+Notion maintains the operating SOP; this repository maintains the skill files and supporting resources. Read the complete current skill folder, including the references required by the task. GitHub publication does not prove installation or a live runtime test.
+
+
 ## When to Use This Skill
 
 - A governed record needs an authoritative code before it can be created or published.
