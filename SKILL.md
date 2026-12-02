@@ -9,9 +9,9 @@ Use the configured central allocator whenever a governed knowledge record requir
 
 Requires allocator 2.2.0 for record administration. Jack authorizes the scope of changes; the configured administrator identity controls these commands. Edith and Marsha are the designated code-correction administrators. Other agents may use approved ordinary lookup/allocation workflows, but must hand coordinated corrections or deletions to Edith or Marsha; installing this skill does not grant administrator access. The maintained [Z-Code-Allocation-Skill-SOP](https://app.notion.com/p/3a3a3e33d58180f7bf5ed69f0a398b84) owns the human procedure.
 
-## Quick Swipes Boundary
+## Quick-Swipes Boundary
 
-Quick Swipes codes are optional indefinitely. Do not invoke the allocator or queue Edith's code review for an ordinary uncoded swipe. Preserve existing valid codes; optional does not authorize deleting codes or allocations. If an optional allocation is separately authorized, use the normal allocator and verification process. A new substantive entity/collection outside Quick Swipes or an authorized move out follows its destination's normal code rules, including the authorized outside-agent handoff where applicable.
+Quick-Swipes codes are optional indefinitely. Do not invoke the allocator or queue Edith's code review for an ordinary uncoded swipe. Preserve existing valid codes; optional does not authorize deleting codes or allocations. If an optional allocation is separately authorized, use the normal allocator and verification process. A new substantive entity/collection outside Quick-Swipes or an authorized move out follows its destination's normal code rules, including the authorized outside-agent handoff where applicable.
 
 ## Runtime Client
 
