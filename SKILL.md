@@ -9,6 +9,10 @@ Use the configured central allocator whenever a governed knowledge record requir
 
 Requires allocator 2.2.0 for record administration. Jack authorizes the scope of changes; the configured administrator identity controls these commands. Edith and Marsha are the designated code-correction administrators. Other agents may use approved ordinary lookup/allocation workflows, but must hand coordinated corrections or deletions to Edith or Marsha; installing this skill does not grant administrator access. The maintained [Z-Code-Allocation-Skill-SOP](https://app.notion.com/p/3a3a3e33d58180f7bf5ed69f0a398b84) owns the human procedure.
 
+## Quick Swipes Boundary
+
+Quick Swipes codes are optional indefinitely. Do not invoke the allocator or queue Edith's code review for an ordinary uncoded swipe. Preserve existing valid codes; optional does not authorize deleting codes or allocations. If an optional allocation is separately authorized, use the normal allocator and verification process. A new substantive entity/collection outside Quick Swipes or an authorized move out follows its destination's normal code rules, including the authorized outside-agent handoff where applicable.
+
 ## Runtime Client
 
 The allocator is a bundled command-line client, not a separately exposed MCP or `ALL_TOOLS` entry. Absence from a tool registry does not mean the allocator is unavailable.
@@ -170,4 +174,3 @@ Use the allocator command, endpoint, credentials, classifications, and review ow
 ## Governance and Operational Records
 
 The authoritative technical copy and current deployment evidence are maintained in the [ZedBiz source repository](https://github.com/ZedBiz44/z-code-allocation-Skill). Keep implementation, security and rollback, validation, and pilot records in its `docs/` directory. Those operational records are not runtime instructions and are excluded from the generated package.
-
